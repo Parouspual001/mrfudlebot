@@ -28,8 +28,8 @@ from Crypto.Cipher import PKCS1_v1_5
 # ============================================================
 # CONFIGURATION — EDIT THESE
 # ============================================================
-BOT_TOKEN       = "8207461735:AAEGAERRiubJsaXdALODyC3qNuesSe0jhWU"
-ADMIN_ID        = 7292047135          # <-- PUT YOUR TELEGRAM CHAT ID HERE (integer)
+BOT_TOKEN       = "8695209369:AAEFmd3b6F1E_bvUqvdaIJLH6b7lwW1r2fg"
+ADMIN_ID        = 8233015284          # <-- PUT YOUR TELEGRAM CHAT ID HERE (integer)
 WEB_PORT        = 5000       # Web admin panel port
 WEB_SECRET      = "admin"    # Web admin panel password (change this!)
 DB_FILE         = "ccbot.db"
